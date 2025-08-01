@@ -1,0 +1,70 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.sln.ide
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+project.lock.json
+project.fragment.lock.json
+
+# User-specific files
+*.userprefs
+*.dbmdl
+
+# IIS Express
+.vsconfig
+iisexpress/
+*.iis
+
+# Resharper & JetBrains Rider
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.sln.iml
+
+# Rider-specific
+.idea/
+.idea/**
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# Windows image file caches
+*.stackdump
+
+# Others
+*.cache
+*.sqlite
+*.pidb
+*.svclog
+*.pdb
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*.old
+*.orig
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
